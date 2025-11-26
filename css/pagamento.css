@@ -1,0 +1,74 @@
+.pagamento-container {
+    width: 80.75%;
+    margin: 60px auto;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 40px 30px;
+    border-radius: 12px;
+    border: 2px solid rgb(240, 32, 118);
+    box-shadow: rgb(240, 32, 118) -2px 2px 6px;
+}
+
+.pagamento-container h1 {
+    text-align: center;
+    font-family: 'Mr Darcy W01 Regular';
+    color: white;
+    font-size: 38px;
+    margin-bottom: 25px;
+    text-shadow: rgb(240, 32, 118) 2px 2px 5px,
+        rgb(240, 32, 118) -2px -2px 5px,
+        rgb(240, 32, 118) 2px -2px 5px,
+        rgb(240, 32, 118) -2px 2px 5px;
+}
+
+.pagamento-container h3 {
+    font-family: 'Mr Darcy W01 Regular';
+    color: white;
+    font-size: 28px;
+    margin: 25px 0 10px;
+    text-shadow: rgb(240, 32, 118) 2px 2px 5px,
+        rgb(240, 32, 118) -2px -2px 5px,
+        rgb(240, 32, 118) 2px -2px 5px,
+        rgb(240, 32, 118) -2px 2px 5px;
+}
+
+.pagamento-container input[type="text"],
+.pagamento-container input[type="email"],
+.pagamento-container input[type="tel"],
+.pagamento-container input[type="number"] {
+    width: 97%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: box-shadow 0.3s ease, border 0.3s ease;
+}
+
+.pagamento-container input[type="text"]:focus,
+.pagamento-container input[type="email"]:focus {
+    border: 1px solid rgb(240, 32, 118);
+    box-shadow: 0 0 8px rgb(240, 32, 118);
+    outline: none;
+}
+
+.pagamento-container input[type="submit"] {
+    background-color: rgb(240, 32, 118);
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 20px;
+    font-family: 'Mr Darcy W01 Regular';
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 15px;
+    width: 100%;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.pagamento-container input[type="submit"]:hover {
+    background-color: #ff4081;
+    box-shadow: 0 0 12px #ff4081, 0 0 25px #ff4081;
+    transform: scale(1.03);
+}

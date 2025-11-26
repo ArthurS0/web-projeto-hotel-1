@@ -1,0 +1,92 @@
+/* ============================
+   MAPA
+============================ */
+.mapa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px; /* antes era -400px */
+    margin-right: 0;
+}
+
+.mapa img {
+    width: 1400px;        /* mapa maior */
+    max-width: 90vw;      /* nunca ultrapassa a tela */
+    height: auto;
+    box-shadow: 0 0 15px rgba(240, 32, 118, 0.5);
+    border-radius: 10px;
+}
+
+
+/* ============================
+   CAIXA DE LOCALIZAÇÃO (texto)
+============================ */
+.local {
+    color: rgb(240, 32, 118);
+    text-shadow: rgb(240, 32, 118) 0px 0px 10px;
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Mr Darcy W01 Regular';
+    width: 60%;
+    margin: 40px auto 0; /* centralizado e sem sobrepor o mapa */
+    padding: 50px 30px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 15px;
+    border: 2px solid rgb(240, 32, 118);
+    box-shadow: 0 0 20px rgba(240, 32, 118, 0.6);
+    line-height: 1.5;
+}
+
+
+/* ============================
+   RESPONSIVIDADE
+============================ */
+
+/* 📱 Tablets */
+@media (max-width: 1024px) {
+
+    .mapa img {
+        width: 100%;
+        max-width: 900px;
+    }
+
+    .local {
+        width: 80%;
+        font-size: 28px;
+        margin-top: 30px;
+        padding: 40px 25px;
+    }
+}
+
+
+/* 📱 Celulares */
+@media (max-width: 768px) {
+
+    .mapa img {
+        width: 95%;
+        max-width: 600px;
+    }
+
+    .local {
+        width: 90%;
+        font-size: 22px;
+        padding: 30px 20px;
+        margin-top: 25px;
+    }
+}
+
+
+/* 📱 Celulares pequenos */
+@media (max-width: 480px) {
+
+    .mapa img {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .local {
+        width: 95%;
+        font-size: 18px;
+        padding: 25px 18px;
+    }
+}

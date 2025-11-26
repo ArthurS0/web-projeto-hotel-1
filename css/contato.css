@@ -1,0 +1,201 @@
+/* ===== Container Principal ===== */
+.contato-container {
+    background-color: var(--t1);
+    max-width: 60rem !important;
+    width: 60rem !important;
+    padding: 4rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 2rem var(--t3);
+    color: var(--p2);
+    font-family: 'Mr Darcy W01 Regular', serif;
+    text-align: center;
+    border: 0.125rem solid var(--p3);
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+
+    /* REMOVIDO: margin-top grande e o auto centralizado */
+    margin: 0;
+}
+
+
+/* ===== Título ===== */
+.contato-container h1 {
+    font-size: 2.25rem;
+    margin-bottom: 2rem;
+    color: var(--p3);
+    text-shadow: 0.125rem 0.125rem 0.3125rem var(--t3);
+}
+
+/* ===== Formulário ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    text-align: left;
+}
+
+label {
+    font-size: 1.125rem;
+    color: var(--p3);
+    text-shadow: 0.0625rem 0.0625rem 0.125rem var(--p4);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 0.125rem solid var(--p3);
+    border-radius: 0.5rem;
+    background-color: var(--p1);
+    color: var(--p2);
+    font-size: 1rem;
+    outline: none;
+    box-sizing: border-box;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--p2);
+    box-shadow: 0 0 0.5rem var(--p3);
+}
+
+/* ===== Botão ===== */
+.button-v2 {
+    background-color: var(--p3);
+    color: var(--p2);
+    border: none;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 1.125rem;
+    font-family: 'Mr Darcy W01 Regular', serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.button-v2:hover {
+    background-color: var(--p3);
+    box-shadow: 0 0 0.625rem var(--p3), 0 0 1.25rem var(--p3);
+}
+
+/* ===== Imagem Alastor ===== */
+.alastor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0; /* antes: 15rem */
+}
+
+.alastor img {
+    margin-top: 7rem;
+    max-width: 20rem;
+    height: auto;
+    filter: drop-shadow(0 0 1rem var(--t3));
+    transition: transform 0.3s ease;
+}
+
+.alastor img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== Logo 2 ===== */
+.logo2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0; /* antes: margin-top: 2rem */
+}
+
+.logo2 img {
+    margin-top: 16rem;
+    max-width: 25rem;
+    height: auto;
+    filter: drop-shadow(0 0 1rem var(--t3));
+    transition: transform 0.3s ease;
+}
+
+.logo2 img:hover {
+    transform: scale(1.05);
+}
+
+/* ======== Layout principal do contato (lado a lado) ======== */
+.pagina-contato {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 4rem;            /* espaço entre as colunas */
+    margin-top: 6rem;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+    margin-bottom: 4rem; /* ajuste como quiser */
+}
+
+.pagina-contato > * {
+    flex-shrink: 0;   /* impede de diminuir */
+    flex-grow: 0;     /* impede de expandir automaticamente */
+}
+
+.alastor,
+.logo2 {
+    width: fit-content;
+}
+
+/* ===== MOBILE (até 1024px) ===== */
+@media (max-width: 1024px) {
+
+    /* some as imagens */
+    .alastor,
+    .logo2 {
+        display: none;
+    }
+
+    /* centraliza o container */
+    .pagina-contato {
+        justify-content: center;
+        align-items: center;
+        margin-top: 2rem;
+        gap: 0;
+    }
+
+    .contato-container {
+        width: 90% !important;
+        max-width: 40rem !important;
+        padding: 2.5rem;
+        margin: 0 auto;
+    }
+}
+
+/* ===== CELULARES (até 600px) ===== */
+@media (max-width: 600px) {
+
+    .contato-container {
+        width: 95% !important;
+        max-width: 32rem !important;
+        padding: 2rem;
+    }
+
+    .contato-container h1 {
+        font-size: 1.8rem;
+    }
+
+    label {
+        font-size: 1rem;
+    }
+
+    input,
+    textarea {
+        font-size: 0.95rem;
+        padding: 0.65rem 0.9rem;
+    }
+
+    .button-v2 {
+        font-size: 1rem;
+        padding: 0.65rem;
+    }
+}
